@@ -1,0 +1,50 @@
+{
+  "ambiente": {
+    "data_execucao_utc": "2026-12-15T21:04:41.116850+00:00",
+    "python": "3.13.18",
+    "sistema_operacional": "Linux 6.6.159+",
+    "cvxpy": "1.6.7",
+    "highspy_highs": "1.16.1"
+  },
+  "etapa_a_base": {
+    "status": "optimal",
+    "J_0": 0.4,
+    "delta_otimo": [
+      0.4,
+      0.35,
+      0.0,
+      0.1
+    ],
+    "J_residual_otimo": 0.1875
+  },
+  "etapa_a_estresse": {
+    "status": "optimal",
+    "J_estresse_otimo": 0.275
+  },
+  "etapa_b_pl": {
+    "status": "optimal",
+    "Z_otimo": 6.5,
+    "alocacao_x_it": [
+      [
+        1.5,
+        1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.5
+      ]
+    ],
+    "deficit_s_i": [
+      1.0,
+      0.0,
+      1.5
+    ]
+  }
+}
