@@ -1,0 +1,8 @@
+# Dependências da simulação computacional da Seção 3.3 (Núcleo Zizi)
+# Ambiente validado em 15 dez. 2026 (2026-12-15T21:04:41.116850+00:00)
+# Python: 3.13.18 | SO: Linux 6.6.159+
+cvxpy==1.6.7
+highspy==1.16.1
+# Versão exata de numpy não constava no JSON de auditoria; mantido sem pin para não inventar versão:
+numpy
+# scipy é instalado como dependência transitiva de cvxpy (não importado diretamente no script)
