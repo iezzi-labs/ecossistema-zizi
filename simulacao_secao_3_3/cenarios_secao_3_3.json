@@ -1,0 +1,228 @@
+{
+  "descricao": "Entradas declaradas e resultados esperados dos exemplos operacionais da Seção 3.3 (Preprint Núcleo Zizi, 2026).",
+  "parametros_comuns_etapa_A": {
+    "E": [
+      0.85,
+      0.8,
+      0.55,
+      0.85
+    ],
+    "alpha_E": 0.5,
+    "w2": 0.25,
+    "w4": 0.25,
+    "v1": 1.0,
+    "v3": 1.0,
+    "w_min": 0.05,
+    "gamma": [
+      1.0,
+      1.0,
+      1.0,
+      1.5
+    ],
+    "B_max": 0.9,
+    "u_t": [
+      0.4,
+      0.35,
+      0.1,
+      0.15
+    ],
+    "tau": 0.2,
+    "theta": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "etapa_A_cenario_base": {
+    "S": [
+      0.35,
+      0.3,
+      0.7,
+      0.25
+    ],
+    "rotulo_S": "[declarado]",
+    "esperado": {
+      "C": [
+        0.5,
+        0.5,
+        -0.15,
+        0.6
+      ],
+      "J_inicial": 0.4,
+      "Delta_otimo": [
+        0.4,
+        0.35,
+        0.0,
+        0.1
+      ],
+      "residuos_rho": [
+        0.1,
+        0.15,
+        0.0,
+        0.5
+      ],
+      "J_residual": 0.1875,
+      "decisao": "APROVADO_COM_ALERTA_MATERIAL"
+    }
+  },
+  "etapa_A_estresse_1_dimensional": {
+    "S": [
+      0.45,
+      0.3,
+      0.7,
+      0.2
+    ],
+    "rotulo_S": "[declarado]",
+    "esperado": {
+      "C": [
+        0.4,
+        0.5,
+        -0.15,
+        0.65
+      ],
+      "Delta_otimo": [
+        0.4,
+        0.35,
+        0.0,
+        0.1
+      ],
+      "residuos_rho": [
+        0.0,
+        0.15,
+        0.0,
+        0.55
+      ],
+      "J_residual": 0.175,
+      "decisao": "BLOQUEIO_DIMENSIONAL"
+    }
+  },
+  "etapa_A_estresse_2_duplo_bloqueio": {
+    "S": [
+      0.15,
+      0.3,
+      0.7,
+      0.1
+    ],
+    "rotulo_S": "[declarado]",
+    "esperado": {
+      "C": [
+        0.7,
+        0.5,
+        -0.15,
+        0.75
+      ],
+      "Delta_otimo": [
+        0.4,
+        0.35,
+        0.0,
+        0.1
+      ],
+      "residuos_rho": [
+        0.3,
+        0.15,
+        0.0,
+        0.65
+      ],
+      "J_residual": 0.275,
+      "decisao": "DUPLO_BLOQUEIO"
+    }
+  },
+  "etapa_B_programacao_linear": {
+    "A": [
+      2.0,
+      2.0,
+      2.5
+    ],
+    "B": [
+      4.5,
+      4.5,
+      5.0
+    ],
+    "U": [
+      [
+        2,
+        1
+      ]
+    ],
+    "atividades": [
+      {
+        "nome": "1. Lista de Cálculo I",
+        "h": 4.0,
+        "D": 2,
+        "p": 5.0,
+        "q": 3.0,
+        "rotulos": {
+          "h": {
+            "rotulo": "[estimado]",
+            "confirmado": true
+          },
+          "q": {
+            "rotulo": "[estimado]",
+            "confirmado": true
+          }
+        }
+      },
+      {
+        "nome": "2. Rascunho de Resenha (PLE I)",
+        "h": 2.0,
+        "D": 3,
+        "p": 3.0,
+        "q": 2.0,
+        "rotulos": {
+          "h": {
+            "rotulo": "[declarado]",
+            "confirmado": true
+          }
+        }
+      },
+      {
+        "nome": "3. Revisão de Conceitos (Física I)",
+        "h": 2.0,
+        "D": 3,
+        "p": 1.0,
+        "q": 1.0,
+        "rotulos": {
+          "h": {
+            "rotulo": "[estimado]",
+            "confirmado": true
+          }
+        }
+      }
+    ],
+    "esperado": {
+      "Z_otimo": 6.5,
+      "alocacoes_X": [
+        [
+          1.5,
+          1.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.5
+        ]
+      ],
+      "deficits_s": [
+        1.0,
+        0.0,
+        1.5
+      ],
+      "restricoes_ativas": {
+        "tempo_A": [
+          "A_3"
+        ],
+        "esforco_B": [
+          "B_1",
+          "B_2"
+        ]
+      }
+    }
+  }
+}
