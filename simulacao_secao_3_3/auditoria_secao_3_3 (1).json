@@ -1,0 +1,284 @@
+{
+  "projeto": "Ecossistema IEZZI.IA — Núcleo Zizi (Bloco 5: Reprodutibilidade Computacional)",
+  "ambiente": {
+    "timestamp_utc": "2026-12-18T18:06:24Z",
+    "sistema_operacional": "Linux 6.6.159+",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "scipy_version": "1.16.3",
+    "cvxpy_version": "1.6.7",
+    "highspy_version": "installed",
+    "solver_efetivo": "HiGHS (via CVXPY)",
+    "backend": "cvxpy"
+  },
+  "calibracao_pesos_eq_2a": {
+    "pesos": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "soma_pesos": 1.0,
+    "alpha_E": 0.5,
+    "alpha_D": 0.5,
+    "v1": 1.0,
+    "v3": 1.0,
+    "w_min": 0.05,
+    "log_auditoria": {
+      "autor": "configuracao_inicial_simetrica",
+      "timestamp_utc": "2026-12-18T18:06:24Z",
+      "confirmacao_humana": true,
+      "antes": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "depois": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "etapa_A_cenario_base": {
+    "status_solver": "optimal",
+    "backend": "cvxpy",
+    "C": [
+      0.5,
+      0.5,
+      -0.15,
+      0.6
+    ],
+    "J_inicial": 0.4,
+    "Delta_otimo": [
+      0.4,
+      0.35,
+      0.0,
+      0.1
+    ],
+    "residuos_rho": [
+      0.1,
+      0.15,
+      0.0,
+      0.5
+    ],
+    "J_residual": 0.1875,
+    "custo_instrucional_usado": 0.9,
+    "B_max": 0.9,
+    "restricoes_ativas": [
+      "B_max",
+      "u_1",
+      "u_2"
+    ],
+    "duplo_portao": {
+      "tau": 0.2,
+      "theta": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "portao_global_ok": true,
+      "portao_dimensional_ok": true,
+      "dimensoes_violadas": [],
+      "dimensoes_na_fronteira": [
+        4
+      ],
+      "decisao": "APROVADO_COM_ALERTA_MATERIAL",
+      "protocolo": "LIBERAR_ETAPA_B_COM_ALERTA",
+      "passa_para_etapa_B": true
+    }
+  },
+  "etapa_A_estresse_1_dimensional": {
+    "status_solver": "optimal",
+    "backend": "cvxpy",
+    "C": [
+      0.4,
+      0.5,
+      -0.15,
+      0.65
+    ],
+    "J_inicial": 0.3875,
+    "Delta_otimo": [
+      0.4,
+      0.35,
+      0.0,
+      0.1
+    ],
+    "residuos_rho": [
+      0.0,
+      0.15,
+      0.0,
+      0.55
+    ],
+    "J_residual": 0.175,
+    "custo_instrucional_usado": 0.9,
+    "B_max": 0.9,
+    "restricoes_ativas": [
+      "B_max",
+      "u_1",
+      "u_2"
+    ],
+    "duplo_portao": {
+      "tau": 0.2,
+      "theta": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "portao_global_ok": true,
+      "portao_dimensional_ok": false,
+      "dimensoes_violadas": [
+        4
+      ],
+      "dimensoes_na_fronteira": [],
+      "decisao": "BLOQUEIO_DIMENSIONAL",
+      "protocolo": "PROTOCOLO_MICRO_BLOCO_15_MIN",
+      "passa_para_etapa_B": false
+    }
+  },
+  "etapa_A_estresse_2_duplo_bloqueio": {
+    "status_solver": "optimal",
+    "backend": "cvxpy",
+    "C": [
+      0.7,
+      0.5,
+      -0.15,
+      0.75
+    ],
+    "J_inicial": 0.4875,
+    "Delta_otimo": [
+      0.4,
+      0.35,
+      0.0,
+      0.1
+    ],
+    "residuos_rho": [
+      0.3,
+      0.15,
+      0.0,
+      0.65
+    ],
+    "J_residual": 0.275,
+    "custo_instrucional_usado": 0.9,
+    "B_max": 0.9,
+    "restricoes_ativas": [
+      "B_max",
+      "u_1",
+      "u_2"
+    ],
+    "duplo_portao": {
+      "tau": 0.2,
+      "theta": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "portao_global_ok": false,
+      "portao_dimensional_ok": false,
+      "dimensoes_violadas": [
+        4
+      ],
+      "dimensoes_na_fronteira": [],
+      "decisao": "DUPLO_BLOQUEIO",
+      "protocolo": "PROTOCOLO_MICRO_BLOCO_15_MIN",
+      "passa_para_etapa_B": false
+    }
+  },
+  "etapa_B_programacao_linear": {
+    "status_solver": "optimal",
+    "backend": "cvxpy",
+    "Z_otimo": 6.5,
+    "alocacoes_X": [
+      [
+        1.5,
+        1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.5
+      ]
+    ],
+    "deficits_s": [
+      1.0,
+      0.0,
+      1.5
+    ],
+    "tempo_usado_por_periodo": [
+      1.5,
+      1.5,
+      2.5
+    ],
+    "tempo_disponivel_A": [
+      2.0,
+      2.0,
+      2.5
+    ],
+    "esforco_usado_por_periodo": [
+      4.5,
+      4.5,
+      4.5
+    ],
+    "esforco_disponivel_B": [
+      4.5,
+      4.5,
+      5.0
+    ],
+    "restricoes_ativas": {
+      "tempo_A": [
+        "A_3"
+      ],
+      "esforco_B": [
+        "B_1",
+        "B_2"
+      ]
+    },
+    "violacoes_pos_prazo_eq7": [],
+    "diagnosticos_por_atividade": [
+      {
+        "atividade_id": 1,
+        "nome": "1. Lista de Cálculo I",
+        "alocacoes_por_periodo": [
+          1.5,
+          1.5,
+          0.0
+        ],
+        "deficit_s_i": 1.0,
+        "diagnostico_auditavel": "Limitado por orçamento de esforço (B_1, B_2)."
+      },
+      {
+        "atividade_id": 2,
+        "nome": "2. Rascunho de Resenha (PLE I)",
+        "alocacoes_por_periodo": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "deficit_s_i": 0.0,
+        "diagnostico_auditavel": "Cobertura integral até o prazo."
+      },
+      {
+        "atividade_id": 3,
+        "nome": "3. Revisão de Conceitos (Física I)",
+        "alocacoes_por_periodo": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "deficit_s_i": 1.5,
+        "diagnostico_auditavel": "Limitado por orçamento de esforço (B_1, B_2) e tempo líquido (A_3)."
+      }
+    ]
+  }
+}
